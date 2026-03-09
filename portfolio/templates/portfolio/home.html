@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}My Portfolio - Home{% endblock %}
+{% block content %}
+    <section class="hero">
+        
+    </section>
+    <section class='projects'>
+        <h2>Featured Projects</h2>
+        <div class='project-grid '>
+            <div class='project-card'>
+                <img src="{% static "images/project1.jpg" %}" alt="project1" srcset="">
+                <h3>Portfolio Websites</h3>
+            </div>
+            <div class='project-card'>
+                <img src="{% static "images/project2.jpg" %}" alt="project2" srcset="">
+                <h3>Ecommerce Stores</h3>
+            </div>
+            <div class='project-card'>
+                <img src="{% static "images/project1.jpg" %}" alt="project3" srcset="">
+                <h3>Blog</h3>
+            </div>
+            <div class='project-card'>
+                <img src="{% static "images/project2.jpg" %}" alt="project4" srcset="">
+                <h3>Chat Application</h3>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}
